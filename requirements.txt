@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy
+matplotlib
+statsmodels
+openai>=1.60
+openpyxl
+ipywidgets
+jupyter
